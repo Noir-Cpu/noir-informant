@@ -1,13 +1,13 @@
 {
   "fixtures/E0.csv": {
-    "fetched_at": "2026-11-27T21:14:36Z",
+    "fetched_at": "2026-12-02T02:20:10Z",
     "rows": 10,
-    "sha256": "d0503b3295f400fddb5516bd8e0cc486e277f466269d4932c37959903c04cadc"
+    "sha256": "4ba76a31d7b5ec5c0f04949cb856af49fdab3ff467df52e4af40b0fe58dcee3e"
   },
   "fixtures/SP1.csv": {
-    "fetched_at": "2026-11-27T21:14:36Z",
-    "rows": 10,
-    "sha256": "ac1c54cac2c2ca22f5ecce790d13072e2c06e9aa741aa6f2e29c57ffeb4f8219"
+    "fetched_at": "2026-12-02T02:20:10Z",
+    "rows": 2,
+    "sha256": "fb909f8bb286ddeb06d2d898d235490bde312e0630eba7cce127e483eb81a7a9"
   },
   "results/E0/1617.csv": {
     "fetched_at": "2026-09-29T19:07:09Z",
@@ -115,8 +115,8 @@
     "sha256": "f98617a3cd98c6a08cd91cf78bc236aabb14d4c946f8611171956aaf66e1bdfc"
   },
   "results/SP1/2627.csv": {
-    "fetched_at": "2026-12-01T01:57:42Z",
-    "rows": 138,
-    "sha256": "c672abf6157bdab85d1e6b9b41d891a9fa3b641b3926c2f8021117b76c7ed0c2"
+    "fetched_at": "2026-12-02T02:20:10Z",
+    "rows": 139,
+    "sha256": "cbc34802244174d669bb7edced10f4ae17f20433e814f5c09c33bade9fab1530"
   }
 }

@@ -21,22 +21,222 @@
   },
   {
     "division": "SP1",
-    "date": "2026-11-30",
-    "kickoff_utc": "2026-11-30T20:00:00Z",
-    "home": "Espanol",
-    "away": "Getafe",
+    "date": "2026-12-02",
+    "kickoff_utc": "2026-12-02T18:00:00Z",
+    "home": "Sociedad",
+    "away": "Real Madrid",
     "probs": [
-      0.460939,
-      0.297371,
-      0.24169
+      0.176797,
+      0.263933,
+      0.55927
     ],
     "book": [
-      0.464441,
-      0.297533,
-      0.238026
+      0.158491,
+      0.181132,
+      0.660377
     ],
-    "published_at": "2026-11-27T21:14:44Z",
-    "hash": "f0c800a5287c0ff2b85524e78eb6a92527984c72222524ee9d2765ecf3621dc6",
-    "seq": 133
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "e114d960a0b31a69eb806a3fda1636fa64d3f3ba7924b13e790660aad85aa324",
+    "seq": 143
+  },
+  {
+    "division": "E0",
+    "date": "2026-12-02",
+    "kickoff_utc": "2026-12-02T19:30:00Z",
+    "home": "Chelsea",
+    "away": "Crystal Palace",
+    "probs": [
+      0.570927,
+      0.259074,
+      0.169999
+    ],
+    "book": [
+      0.601363,
+      0.209809,
+      0.188828
+    ],
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "c4b14d6fe0f3a6cd71247e6fab17306aac2c0f4a3642548a4d217a21f541e462",
+    "seq": 134
+  },
+  {
+    "division": "E0",
+    "date": "2026-12-02",
+    "kickoff_utc": "2026-12-02T19:30:00Z",
+    "home": "Hull",
+    "away": "Nott'm Forest",
+    "probs": [
+      0.463885,
+      0.29659,
+      0.239524
+    ],
+    "book": [
+      0.243056,
+      0.270833,
+      0.486111
+    ],
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "ee3ecd6b646180692c894ebcd50a89e225dce7b9231af8baea9e7eb160bc35e4",
+    "seq": 135
+  },
+  {
+    "division": "E0",
+    "date": "2026-12-02",
+    "kickoff_utc": "2026-12-02T19:30:00Z",
+    "home": "Liverpool",
+    "away": "Sunderland",
+    "probs": [
+      0.67815,
+      0.20732,
+      0.11453
+    ],
+    "book": [
+      0.73187,
+      0.172987,
+      0.095143
+    ],
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "0dd3e563f7ba95086ff2160003c3263de06c3ad618d62e0be34135fdc52a63b7",
+    "seq": 136
+  },
+  {
+    "division": "E0",
+    "date": "2026-12-02",
+    "kickoff_utc": "2026-12-02T19:30:00Z",
+    "home": "Man City",
+    "away": "Leeds",
+    "probs": [
+      0.610468,
+      0.241394,
+      0.148138
+    ],
+    "book": [
+      0.584893,
+      0.225602,
+      0.189505
+    ],
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "6b9fbdf4b0b0cd46ce715d8fdb34f8f28144a38468e9fa25eab85eabf3d82a06",
+    "seq": 137
+  },
+  {
+    "division": "E0",
+    "date": "2026-12-02",
+    "kickoff_utc": "2026-12-02T20:15:00Z",
+    "home": "Aston Villa",
+    "away": "Everton",
+    "probs": [
+      0.499031,
+      0.286151,
+      0.214818
+    ],
+    "book": [
+      0.485044,
+      0.252223,
+      0.262732
+    ],
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "d52b4724f5fc9c77c18e04c7b942ecea8a1d957a6be61ff192fe19d257c0cda4",
+    "seq": 138
+  },
+  {
+    "division": "E0",
+    "date": "2026-12-02",
+    "kickoff_utc": "2026-12-02T20:15:00Z",
+    "home": "Bournemouth",
+    "away": "Brighton",
+    "probs": [
+      0.452783,
+      0.299452,
+      0.247765
+    ],
+    "book": [
+      0.441345,
+      0.271112,
+      0.287543
+    ],
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "c074e5882d6dabc923863db9487df31b16eabed1ca623a8db76850b27f029f34",
+    "seq": 139
+  },
+  {
+    "division": "E0",
+    "date": "2026-12-02",
+    "kickoff_utc": "2026-12-02T20:15:00Z",
+    "home": "Brentford",
+    "away": "Arsenal",
+    "probs": [
+      0.265044,
+      0.304523,
+      0.430432
+    ],
+    "book": [
+      0.242411,
+      0.262612,
+      0.494976
+    ],
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "55903c393281921ec6e878595f7a701fe499ea7392f109f7ce314b02f5dd7cf5",
+    "seq": 140
+  },
+  {
+    "division": "E0",
+    "date": "2026-12-02",
+    "kickoff_utc": "2026-12-02T20:15:00Z",
+    "home": "Newcastle",
+    "away": "Man United",
+    "probs": [
+      0.465609,
+      0.296126,
+      0.238264
+    ],
+    "book": [
+      0.420081,
+      0.242354,
+      0.337565
+    ],
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "5cbfc195f51ae76f86d75fe7a02e87d21f4ba466ee93612099bb4ac34a497ef3",
+    "seq": 141
+  },
+  {
+    "division": "SP1",
+    "date": "2026-12-02",
+    "kickoff_utc": "2026-12-02T20:30:00Z",
+    "home": "Barcelona",
+    "away": "Ath Madrid",
+    "probs": [
+      0.626641,
+      0.233665,
+      0.139694
+    ],
+    "book": [
+      0.681441,
+      0.165916,
+      0.152643
+    ],
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "039e3ff6af01e2682a95155c4374a35317983772c25e50ea51ccad7928abccc7",
+    "seq": 144
+  },
+  {
+    "division": "E0",
+    "date": "2026-12-03",
+    "kickoff_utc": "2026-12-03T20:00:00Z",
+    "home": "Tottenham",
+    "away": "Fulham",
+    "probs": [
+      0.448151,
+      0.30058,
+      0.251269
+    ],
+    "book": [
+      0.547479,
+      0.263094,
+      0.189428
+    ],
+    "published_at": "2026-12-02T02:20:13Z",
+    "hash": "69597166e1965cdf23a17e6bd2144a818c031788ee7ddc2fd55b85a7d2a89c90",
+    "seq": 142
   }
 ]
