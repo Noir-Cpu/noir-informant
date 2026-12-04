@@ -1,11 +1,11 @@
 {
-  "scored": 133,
-  "rps": 0.20854,
-  "log_loss": 1.00446,
-  "brier": 0.59764,
-  "ece": 0.03599,
-  "bookmaker_rps_same_matches": 0.19865,
-  "model_rps_same_matches": 0.20854,
+  "scored": 143,
+  "rps": 0.20208,
+  "log_loss": 0.98709,
+  "brier": 0.58559,
+  "ece": 0.03699,
+  "bookmaker_rps_same_matches": 0.19319,
+  "model_rps_same_matches": 0.20208,
   "reliability": [
     {
       "lo": 0.0,
@@ -17,44 +17,44 @@
     {
       "lo": 0.1,
       "hi": 0.2,
-      "n": 41,
-      "mean_p": 0.1586,
-      "freq": 0.1707
+      "n": 46,
+      "mean_p": 0.1576,
+      "freq": 0.1522
     },
     {
       "lo": 0.2,
       "hi": 0.3,
-      "n": 136,
-      "mean_p": 0.2624,
-      "freq": 0.2206
+      "n": 150,
+      "mean_p": 0.2619,
+      "freq": 0.2133
     },
     {
       "lo": 0.3,
       "hi": 0.4,
-      "n": 111,
-      "mean_p": 0.3291,
-      "freq": 0.3514
+      "n": 112,
+      "mean_p": 0.3289,
+      "freq": 0.3571
     },
     {
       "lo": 0.4,
       "hi": 0.5,
-      "n": 58,
-      "mean_p": 0.4474,
-      "freq": 0.4828
+      "n": 63,
+      "mean_p": 0.4486,
+      "freq": 0.4762
     },
     {
       "lo": 0.5,
       "hi": 0.6,
-      "n": 26,
-      "mean_p": 0.5521,
-      "freq": 0.5769
+      "n": 28,
+      "mean_p": 0.553,
+      "freq": 0.6071
     },
     {
       "lo": 0.6,
       "hi": 0.7,
-      "n": 10,
-      "mean_p": 0.6487,
-      "freq": 0.5
+      "n": 13,
+      "mean_p": 0.6463,
+      "freq": 0.6154
     },
     {
       "lo": 0.7,
