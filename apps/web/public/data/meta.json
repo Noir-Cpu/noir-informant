@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T17:30:17Z",
+  "generated_at": "2026-12-08T01:57:07Z",
   "model": "elo-v1",
-  "results_through": "2026-12-03",
-  "matches_in_history": 7871,
+  "results_through": "2026-12-07",
+  "matches_in_history": 7891,
   "params": {
     "k": 20,
     "home_adv": 70,
