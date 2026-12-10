@@ -1,11 +1,11 @@
 {
-  "scored": 163,
-  "rps": 0.20424,
-  "log_loss": 1.00053,
-  "brier": 0.59554,
-  "ece": 0.02924,
-  "bookmaker_rps_same_matches": 0.1961,
-  "model_rps_same_matches": 0.20424,
+  "scored": 164,
+  "rps": 0.20534,
+  "log_loss": 1.00292,
+  "brier": 0.59715,
+  "ece": 0.02722,
+  "bookmaker_rps_same_matches": 0.19651,
+  "model_rps_same_matches": 0.20534,
   "reliability": [
     {
       "lo": 0.0,
@@ -24,9 +24,9 @@
     {
       "lo": 0.2,
       "hi": 0.3,
-      "n": 170,
-      "mean_p": 0.2615,
-      "freq": 0.2235
+      "n": 172,
+      "mean_p": 0.2616,
+      "freq": 0.2267
     },
     {
       "lo": 0.3,
@@ -38,9 +38,9 @@
     {
       "lo": 0.4,
       "hi": 0.5,
-      "n": 69,
+      "n": 70,
       "mean_p": 0.4486,
-      "freq": 0.4638
+      "freq": 0.4571
     },
     {
       "lo": 0.5,
