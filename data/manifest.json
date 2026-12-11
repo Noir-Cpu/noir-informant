@@ -1,13 +1,13 @@
 {
   "fixtures/E0.csv": {
-    "fetched_at": "2026-12-04T20:47:25Z",
+    "fetched_at": "2026-12-11T15:00:10Z",
     "rows": 10,
-    "sha256": "eb218f93dc60876f7a49cab728fdc0c2a79c114be854107740c9d4e638fde382"
+    "sha256": "1867720d9ddfec345fa0ff5f8733933f41b6da4cff3268ec8b26eac6bdd42b41"
   },
   "fixtures/SP1.csv": {
-    "fetched_at": "2026-12-04T20:47:25Z",
+    "fetched_at": "2026-12-11T15:00:10Z",
     "rows": 10,
-    "sha256": "fad135478c8f0da5c9b264aa2531de02b1da0ae63abc5cc4f8bd756e5a8c3014"
+    "sha256": "c6d0b5782e66c8dfd840a946f7a71dff2ee5a98b6517989a2c846ddf2e5e1c3b"
   },
   "results/E0/1617.csv": {
     "fetched_at": "2026-09-29T19:07:09Z",
