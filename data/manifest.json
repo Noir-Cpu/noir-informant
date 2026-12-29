@@ -1,8 +1,8 @@
 {
   "fixtures/E0.csv": {
-    "fetched_at": "2026-12-24T22:50:51Z",
+    "fetched_at": "2026-12-29T19:55:23Z",
     "rows": 10,
-    "sha256": "0bee1c7c90df45fd696a0c4c0966a8d48b4652ef4a1cce1b3c96425207eef4e0"
+    "sha256": "c9d61f6c25a8b0ab0f9899d0820df30051bee60b746caf17bcfb8141a616a9a6"
   },
   "fixtures/SP1.csv": {
     "fetched_at": "2026-12-18T21:56:49Z",
