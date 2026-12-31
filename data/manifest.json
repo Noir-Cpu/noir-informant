@@ -60,9 +60,9 @@
     "sha256": "b732e3d3bc7e361038d849168d2e9012f4a48a2deba62a8c35bfb76a98a207a7"
   },
   "results/E0/2627.csv": {
-    "fetched_at": "2026-12-29T07:01:18Z",
-    "rows": 170,
-    "sha256": "683ffba17302c80572e3fc647e6fbea18e01117495e79c88b95179e8112b80ce"
+    "fetched_at": "2026-12-31T14:34:40Z",
+    "rows": 180,
+    "sha256": "e997ba9d22e2763ba18201df9fd1e518873af94c7db1357e75625f90ea47a4c3"
   },
   "results/SP1/1617.csv": {
     "fetched_at": "2026-09-29T19:07:09Z",
